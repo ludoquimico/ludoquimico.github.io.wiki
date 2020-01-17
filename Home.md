@@ -34,18 +34,18 @@ Clique em "Executar como administrador" e aguarde a mensagem de atualização do
 usuário$ sudo apt-get install libphysfs1 liballegro5.2 liballegro-acodec5.2 liballegro-audio5.2 liballegro-image5.2 liballegro-physfs5.2 liballegro-ttf5.2 liballegro-video5.2 libsqlcipher0 libcurl4
 4) Ainda em modo ROOT, instale o (arquivo.deb) copiado do site, conforme comando abaixo:
 
-usuário$ dpkg -i arquivo.deb
+`usuário$ dpkg -i arquivo.deb`
 
 5) No terminal, em modo usuário, crie uma pasta de sua preferência;
 6) Entre na pasta criada e execute o comando:
 
-usuário$ ludo_quimico
+`usuário$ ludo_quimico`
 
 O primeiro uso faz o download da base de questões para a pasta que acabou de criar. Se estiver sem Internet, você pode copiar manualmente os arquivos ludo_quimico.dat e ludo_quimico.zip que estão na pasta /usr/bin para a pasta que acabou de criar. Certifique-se que o seu usuário tem permissão para realizar essas ações.
 
 Para novas atualizações na base de questões, pelo terminal do Linux entre novamente na pasta que você criou e execute o seguinte comando:
 
-usuário$ ludo_quimico --update
+`usuário$ ludo_quimico --update`
 
 Esse comando faz o donwload da última base de questões atualizada.
 
