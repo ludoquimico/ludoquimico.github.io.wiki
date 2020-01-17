@@ -19,7 +19,8 @@ A conexão com a Internet é necessária apenas para a atualização do software
 
 Para atualizar a base de questões do jogo, clique como o botão direito do mouse no ícone "Atualizar base de questões" no Desktop ou no Menu Iniciar, conforme imagens abaixo.
 
-
+![](https://ludoquimico.github.io/img/win2.png)
+![](https://ludoquimico.github.io/img/win1.png)
 
 Clique em "Executar como administrador" e aguarde a mensagem de atualização do programa.
 
