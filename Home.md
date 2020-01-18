@@ -2,8 +2,13 @@
 ![](https://ludoquimico.github.io/img/avatar.png)
 
 
-
 ***
+
+[ Configurações de Monitor e Hardware](www.google.com.br)
+
+[ Instruções de Instalação e configuração Windows 7,8 e 10](www.google.com.br)
+
+[ Instruções de Instalação e configuração Linux Debian e Raspbian](www.google.com.br)
 
 
 
