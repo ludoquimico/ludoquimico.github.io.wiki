@@ -1,6 +1,3 @@
-
-***
-
 ![](https://ludoquimico.github.io/img/logo_windows.png)![](https://ludoquimico.github.io/img/logo_winxp.png)
 ## **Instalação Windows 7,8 e 10**
 1. Faça o donwload do arquivo de instalação;
