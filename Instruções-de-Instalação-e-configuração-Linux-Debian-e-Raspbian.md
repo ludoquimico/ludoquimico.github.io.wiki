@@ -1,5 +1,3 @@
-***
-
 ![](https://ludoquimico.github.io/img/logo_linux.png)![](https://ludoquimico.github.io/img/logo_raspberry.png)
 ## Instalação Linux Debian e Raspbian
 1. Faça o donwload do arquivo de instalação (arquivo.deb);
@@ -18,15 +16,3 @@
 `usuário$ ludo_quimico`
 
 O primeiro uso faz o download da base de questões para a pasta que acabou de criar. Se estiver sem Internet, você pode copiar manualmente os arquivos **ludo_quimico.dat** e **ludo_quimico.zip** que estão na pasta /usr/bin para a pasta que acabou de criar. Certifique-se que o seu usuário tem permissão para realizar essas ações.
-
-Para novas atualizações na base de questões, pelo terminal do Linux entre novamente na pasta que você criou e execute o seguinte comando:
-
-`usuário$ ludo_quimico --update`
-
-Esse comando faz o donwload da última base de questões atualizada.
-
-Qualquer problema com a instalação, entre em contato pelo e-mail manoelguerreiro@yahoo.com.br
-
-Bom estudo e boa diversão!
-
-_Manoel Guerreiro_
