@@ -3,7 +3,8 @@
 
 # Instruções de Instalação e configuração
 
-![](https://ludoquimico.github.io/img/logo_monitor.png)![](https://ludoquimico.github.io/img/logo_hardware.png)![](https://ludoquimico.github.io/img/logo_internet.png)## **Configurações de Monitor e Hardware**
+![](https://ludoquimico.github.io/img/logo_monitor.png)![](https://ludoquimico.github.io/img/logo_hardware.png)![](https://ludoquimico.github.io/img/logo_internet.png)
+## **Configurações de Monitor e Hardware**
 
 O jogo não necessita nenhuma configuração de hardware ou software específica. Ele foi projetado para funcionar em computadores antigos e com pouca memória, algo geralmente encontrado em laboratórios de Informática de escolas públicas (quando estes existem!).
 
@@ -31,6 +32,7 @@ Clique em "**Executar como administrador**" e aguarde a mensagem de atualizaçã
 3) Em modo ROOT, instale as seguintes dependências, conforme comando abaixo:
 
 `usuário$ sudo apt-get install libphysfs1 liballegro5.2 liballegro-acodec5.2 liballegro-audio5.2 liballegro-image5.2 liballegro-physfs5.2 liballegro-ttf5.2 liballegro-video5.2 libsqlcipher0 libcurl4`
+
 4) Ainda em modo ROOT, instale o (arquivo.deb) copiado do site, conforme comando abaixo:
 
 `usuário$ dpkg -i arquivo.deb`
