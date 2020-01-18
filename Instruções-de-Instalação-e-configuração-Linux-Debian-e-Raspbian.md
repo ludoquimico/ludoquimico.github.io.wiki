@@ -16,3 +16,10 @@
 `usuário$ ludo_quimico`
 
 O primeiro uso faz o download da base de questões para a pasta que acabou de criar. Se estiver sem Internet, você pode copiar manualmente os arquivos **ludo_quimico.dat** e **ludo_quimico.zip** que estão na pasta /usr/bin para a pasta que acabou de criar. Certifique-se que o seu usuário tem permissão para realizar essas ações.
+
+
+Para novas atualizações na base de questões, pelo terminal do Linux entre novamente na pasta que você criou e execute o seguinte comando:
+
+`usuário$ ludo_quimico --update`
+
+Esse comando faz o donwload da última base de questões atualizada.
