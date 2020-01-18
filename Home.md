@@ -4,7 +4,7 @@
 
 ***
 
-[ Configurações de Monitor e Hardware](www.google.com.br)
+[ Configurações de Monitor e Hardware](Configurações de Monitor e Hardware)
 
 [ Instruções de Instalação e configuração Windows 7,8 e 10](www.google.com.br)
 
