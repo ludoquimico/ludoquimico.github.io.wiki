@@ -1,9 +1,4 @@
 
-![](https://ludoquimico.github.io/img/avatar.png)
-
-***
-
-
 ***
 
 ![](https://ludoquimico.github.io/img/logo_windows.png)![](https://ludoquimico.github.io/img/logo_winxp.png)
