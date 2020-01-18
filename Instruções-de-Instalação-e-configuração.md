@@ -1,8 +1,6 @@
 
 ![](https://ludoquimico.github.io/img/avatar.png)
 
-# Instruções de Instalação e configuração
-
 ![](https://ludoquimico.github.io/img/logo_monitor.png)![](https://ludoquimico.github.io/img/logo_hardware.png)![](https://ludoquimico.github.io/img/logo_internet.png)
 ## **Configurações de Monitor e Hardware**
 
