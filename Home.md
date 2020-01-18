@@ -3,8 +3,7 @@
 
 # Instruções de Instalação e configuração
 
-![](https://ludoquimico.github.io/img/logo_monitor.png)![](https://ludoquimico.github.io/img/logo_hardware.png)![](https://ludoquimico.github.io/img/logo_internet.png) 
-## **Configurações de Monitor e Hardware**
+![](https://ludoquimico.github.io/img/logo_monitor.png)![](https://ludoquimico.github.io/img/logo_hardware.png)![](https://ludoquimico.github.io/img/logo_internet.png)## **Configurações de Monitor e Hardware**
 
 O jogo não necessita nenhuma configuração de hardware ou software específica. Ele foi projetado para funcionar em computadores antigos e com pouca memória, algo geralmente encontrado em laboratórios de Informática de escolas públicas (quando estes existem!).
 
